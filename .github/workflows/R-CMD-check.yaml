@@ -16,8 +16,15 @@ jobs:
       - uses: r-lib/actions/setup-tinytex@v2
         env:
           TINYTEX_INSTALLER: TinyTeX
-      - name: Install system dependencies
+      - name: Install HTML Tidy for manual validation
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tidy
+          tidy -v
+      - name: Install package dependencies and V8 for math rendering
         uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          extra-packages: any::V8
       - name: Install R dependencies
         run: |
           install.packages(c("devtools", "remotes"))
