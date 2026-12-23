@@ -230,9 +230,7 @@ For example:
 
 Alternatively, the PHP randomizer must be hosted externally.
 
-Example hosted on our server:  
-https://www.horiuchi.org/php/ACHR_Modified_2.php  
-(PHP file [here](https://raw.githubusercontent.com/yhoriuchi/projoint/master/data-raw/ACHR_Modified_2.php))
+[Download the example PHP randomizer](https://raw.githubusercontent.com/yhoriuchi/projoint/master/data-raw/ACHR_Modified_2.php) and host it on your own server.
 
 This method was used in:  
 [Agadjanian, Carey, Horiuchi, and Ryan (2023)](https://www.nowpublishers.com/article/Details/QJPS-21119)
