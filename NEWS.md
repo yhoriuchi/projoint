@@ -1,3 +1,12 @@
+# projoint 1.1.5 (2026-12-23)
+
+## Maintenance and documentation
+
+- Removed a duplicate definition of `set_qoi()`. Its arguments, defaults,
+  and return values are unchanged. Thanks to @soodoku for the fix (#54).
+- Replaced the broken link to the live PHP randomizer in the FAQ with
+  a direct link to the source code for self-hosting.
+
 # projoint 1.1.4 (2026-08-28)
 
 ## Compatibility

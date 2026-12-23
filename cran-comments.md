@@ -1,15 +1,21 @@
 ## Test environments
-- macOS Tahoe 26.6.2 (arm64), R 4.6.1, local
+
+- macOS Tahoe 26.7.4 (arm64), R 4.6.2, local
+- Ubuntu 26.04.1 LTS (x86_64), R 4.6.2, GitHub Actions (before the NEWS update)
 
 ## R CMD check results
-0 errors | 0 warnings | 1 note
 
-* NOTE: Local HTML validation was skipped because the installed `tidy` binary
-  is not recent enough and the optional `V8` package is unavailable. This is
-  environment-specific; all package tests and vignettes completed successfully.
+0 errors | 0 warnings | 0 notes
 
-## Changes since 1.1.3
-- Updated `predict_tau()` for estimatr 2.0.0 by excluding groups with fewer
-  than two respondent clusters before requesting a cluster-robust variance.
-- Added regression coverage confirming that the bundled example retains the
-  same complete predicted-IRR sequence.
+Both environments ran `R CMD check --as-cran` on built source packages.
+Tests, vignette rebuilding, and PDF and HTML manual checks passed.
+
+## Changes since 1.1.4
+
+- Removed a second, identical definition of `set_qoi()`. The public API
+  and results are unchanged.
+- Replaced a broken link in the FAQ with a link to the PHP randomizer source.
+
+## Reverse dependencies
+
+CRAN listed no reverse dependencies for projoint on 2026-12-23.
